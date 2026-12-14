@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hn-puls.github.io/pickle-invite/sitemap.xml
